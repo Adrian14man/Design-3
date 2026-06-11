@@ -1,0 +1,11 @@
+Favicon update complete.
+
+Added favicon code to:
+- about.html
+- contact.html
+- index.html
+- projects.html
+- services.html
+
+The favicon file is located at images/favicon.png.
+Upload/publish this updated folder to your website host.
